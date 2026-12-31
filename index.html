@@ -65,7 +65,7 @@
     "ratingValue": "5.0",
     "reviewCount": "30"
   },
-  "sameAs": ["https://maps.app.goo.gl/hJ4HhdAr8emjLKvS7"]
+  "sameAs": ["https://maps.app.goo.gl/hJ4HhdAr8emjLKvS7", "https://www.facebook.com/profile.php?id=61598332197255"]
 }
 </script>
 <style>
@@ -381,6 +381,38 @@ footer{border-top:1px solid var(--line);background:var(--bg-2);padding:52px 0 40
   *{animation:none!important}
 }
 
+
+/* ---------- How it works / Order form / FAQ ---------- */
+.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:34px 30px;position:relative}
+.step-num{width:52px;height:52px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-family:"Archivo",sans-serif;font-weight:900;font-size:1.4rem;margin-bottom:20px}
+.step h3{font-size:1.25rem;font-weight:800;margin-bottom:9px}
+.step p{color:var(--muted);font-size:.97rem}
+#request{background:var(--bg-2);border-block:1px solid var(--line)}
+.order-form{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:38px 34px;max-width:820px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.field{display:flex;flex-direction:column;gap:8px}
+.field.full{grid-column:1/-1}
+.field label{font-weight:600;font-size:.95rem}
+.field input,.field select,.field textarea{background:var(--bg-2);border:1px solid var(--line);border-radius:12px;color:var(--text);padding:13px 15px;font:inherit;font-size:.98rem;width:100%}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:transparent}
+.field textarea{resize:vertical;min-height:84px}
+.check-field{display:flex;align-items:flex-start;gap:12px;background:var(--accent-soft);border:1px solid rgba(200,243,29,.35);border-radius:12px;padding:15px}
+.check-field input{width:20px;height:20px;margin-top:2px;accent-color:var(--accent);flex:none}
+.check-field label{font-weight:600;cursor:pointer}
+.check-field small{display:block;color:var(--muted);font-weight:400}
+.form-note{color:var(--muted);font-size:.92rem;margin-top:16px}
+.order-form .btn{margin-top:24px;width:100%;padding:16px 26px;font-size:1.02rem}
+.faq-list{max-width:820px;display:flex;flex-direction:column;gap:12px}
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:4px 24px}
+.faq-item summary{cursor:pointer;font-weight:700;font-size:1.02rem;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";color:var(--accent);font-size:1.5rem;font-weight:700;line-height:1;flex:none}
+.faq-item[open] summary::after{content:"–"}
+.faq-item p{color:var(--muted);padding:0 0 20px;font-size:.97rem}
+.faq-item a{color:var(--accent);font-weight:600}
+@media (max-width:880px){.steps-grid{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.order-form{padding:30px 22px}}
+
 /* ---------- Responsive ---------- */
 @media (max-width:1020px){
   .services-grid{grid-template-columns:repeat(2,1fr)}
@@ -427,6 +459,9 @@ footer{border-top:1px solid var(--line);background:var(--bg-2);padding:52px 0 40
       <a href="#services">Services</a>
       <a href="#pricing">Pricing</a>
       <a href="#gallery">Gallery</a>
+      <a href="#how">How it works</a>
+      <a href="#request">Request a Restring</a>
+      <a href="#faq">FAQ</a>
       <a href="#locations">Locations</a>
     </nav>
     <a class="btn btn-accent btn-sm" href="https://wa.me/35799331469?text=Hello!%20I%20would%20like%20to%20book%20a%20racket%20restring." target="_blank" rel="noopener">
@@ -521,6 +556,35 @@ footer{border-top:1px solid var(--line);background:var(--bg-2);padding:52px 0 40
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.6A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8.5 10.5h7M8.5 13.5h4.5"/></svg></div>
           <h3>String &amp; Tension Advice</h3>
           <p>Honest guidance on string choice and tension for your level, style and arm — no upselling, just what works.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- How it works -->
+  <section id="how">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">How it works</span>
+        <h2>Fresh Strings in Three Easy Steps</h2>
+        <p class="section-sub">No appointment needed during opening hours — just drop your racket off and we will take care of the rest.</p>
+      </div>
+      <div class="steps-grid">
+        <article class="step reveal">
+          <div class="step-num" aria-hidden="true">1</div>
+          <h3>Drop off your racket</h3>
+          <p>Bring your racket to Limassol Sporting Club (Mon–Sat) or our home workshop on Sundays. Tell us your string and tension — or ask for our advice.</p>
+        </article>
+        <article class="step reveal">
+          <div class="step-num" aria-hidden="true">2</div>
+          <h3>Strung on the Wilson Baiardo</h3>
+          <p>Your racket is strung with precision on the Wilson Baiardo, the professional machine trusted at the world's biggest tournaments.</p>
+        </article>
+        <article class="step reveal">
+          <div class="step-num" aria-hidden="true">3</div>
+          <h3>Ready same day — pick up &amp; play</h3>
+          <p>Most rackets are ready the same day. We message you on WhatsApp when yours is ready to collect.</p>
         </article>
       </div>
     </div>
@@ -631,6 +695,67 @@ footer{border-top:1px solid var(--line);background:var(--bg-2);padding:52px 0 40
     </div>
   </section>
 
+
+  <!-- Request a Restring -->
+  <section id="request">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Online booking</span>
+        <h2>Request a Restring</h2>
+        <p class="section-sub">Fill in your details and send — your request opens ready-written in WhatsApp. We confirm your drop-off time by reply.</p>
+      </div>
+      <form class="order-form reveal" id="restringForm">
+        <div class="form-grid">
+          <div class="field">
+            <label for="fName">Your name *</label>
+            <input id="fName" name="name" type="text" autocomplete="name" required placeholder="e.g. Andreas">
+          </div>
+          <div class="field">
+            <label for="fPhone">Phone / WhatsApp *</label>
+            <input id="fPhone" name="phone" type="tel" autocomplete="tel" required placeholder="e.g. +357 99 000000">
+          </div>
+          <div class="field">
+            <label for="fRacket">Racket model</label>
+            <input id="fRacket" name="racket" type="text" placeholder="e.g. Wilson Blade 98">
+          </div>
+          <div class="field">
+            <label for="fString">String choice *</label>
+            <select id="fString" name="string" required>
+              <option value="Labour only - own strings (€15)">Labour only — own strings (€15)</option>
+              <option value="Labour + String (€25)" selected>Labour + String (€25)</option>
+              <option value="Premium Luxilon (€30)">Premium Luxilon (€30)</option>
+              <option value="Not sure - need advice">Not sure — need advice</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="fMains">Tension — mains (kg)</label>
+            <input id="fMains" name="mains" type="number" min="10" max="40" step="0.5" inputmode="decimal" placeholder="e.g. 24">
+          </div>
+          <div class="field">
+            <label for="fCrosses">Tension — crosses (kg)</label>
+            <input id="fCrosses" name="crosses" type="number" min="10" max="40" step="0.5" inputmode="decimal" placeholder="e.g. 23">
+          </div>
+          <div class="field">
+            <label for="fDay">Drop-off day</label>
+            <input id="fDay" name="day" type="text" placeholder="e.g. Tomorrow morning">
+          </div>
+          <div class="field">
+            <label for="fNotes">Notes</label>
+            <input id="fNotes" name="notes" type="text" placeholder="Anything we should know?">
+          </div>
+          <div class="field full">
+            <div class="check-field">
+              <input id="fUrgent" name="urgent" type="checkbox">
+              <label for="fUrgent">Urgent same-day service (+€5)<small>Priority restring — ready as fast as possible.</small></label>
+            </div>
+          </div>
+        </div>
+        <button class="btn btn-accent" type="submit">Send Request on WhatsApp</button>
+        <p class="form-note">No payment online — you pay when you collect your racket. Prefer to talk? Call <a href="tel:+35799331469" style="color:var(--accent);font-weight:600">+357 99 331469</a>.</p>
+      </form>
+    </div>
+  </section>
+
   <!-- Locations -->
   <section id="locations">
     <div class="wrap">
@@ -674,15 +799,61 @@ footer{border-top:1px solid var(--line);background:var(--bg-2);padding:52px 0 40
     </div>
   </section>
 
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Good to know</span>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list reveal">
+        <details class="faq-item">
+          <summary>How long does a restring take?</summary>
+          <p>Most rackets are ready the same day, often within a few hours during opening hours. Drop your racket off in the morning and, in most cases, collect it later the same day. We message you on WhatsApp as soon as it is ready.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I bring my own strings?</summary>
+          <p>Yes, of course. Bring your own set of strings and pay labour only — €15. Or choose from our premium strings in stock: labour + string is €25, and Premium Luxilon is €30.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What tension do you recommend?</summary>
+          <p>It depends on your racket, string, level and arm. As a starting point, many club players are happy around 23–25 kg with a polyester string — lower for more power and comfort, higher for more control. Tell us how you play and we will recommend the right setup for you, free of charge.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Do you replace grips?</summary>
+          <p>Yes — we fit fresh base grips and overgrips neatly, so your racket feels secure and comfortable in hand. Ask us in the workshop or on WhatsApp for current grip options.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Where are you? Is there parking?</summary>
+          <p>From Monday to Saturday we are at Limassol Sporting Club, Thirotou Georgiou 15, 3012 Limassol (08:00–11:00 and 15:00–20:00), with parking at the club. Tap "Open in Google Maps" in the Locations section above for directions.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Are you open on Sundays?</summary>
+          <p>Yes — on Sundays we work from our home workshop at Spartis 11, 3041 Limassol, from 10:00 to 16:00. Message us on WhatsApp before you come so we are ready for you.</p>
+        </details>
+        <details class="faq-item">
+          <summary>How can I pay?</summary>
+          <p>You pay when you collect your racket — cash or Revolut. Just ask us on WhatsApp if you would like the details before you come.</p>
+        </details>
+        <details class="faq-item">
+          <summary>I need my racket urgently. Can you help?</summary>
+          <p>Yes — our urgent same-day service puts your racket first in the queue for +€5. Message us on WhatsApp or tick the urgent box in the booking form above, and we will confirm the fastest collection time.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
   <!-- Reviews -->
   <section class="reviews" id="reviews" style="padding-top:20px">
     <div class="wrap reveal">
       <div class="stars" aria-hidden="true">★★★★★</div>
       <h2>Rated 5.0 by Our Players</h2>
-      <p class="section-sub">30 Google reviews from happy customers across Limassol. See what players say about our stringing — and if we've strung your racket, we'd love to hear from you too.</p>
+      <p class="section-sub">30 five-star Google reviews from happy customers across Limassol. See what players say about our stringing — and if we've strung your racket, we'd love to hear from you too.</p>
       <div class="actions">
         <a class="btn btn-accent" href="https://maps.app.goo.gl/hJ4HhdAr8emjLKvS7" target="_blank" rel="noopener">Read our Google reviews</a>
         <a class="btn btn-ghost" href="https://maps.app.goo.gl/hJ4HhdAr8emjLKvS7" target="_blank" rel="noopener">Write a review</a>
+        <a class="btn btn-ghost" href="https://www.facebook.com/profile.php?id=61598332197255" target="_blank" rel="noopener">Follow us on Facebook</a>
       </div>
     </div>
   </section>
@@ -704,6 +875,9 @@ footer{border-top:1px solid var(--line);background:var(--bg-2);padding:52px 0 40
         <a href="#services">Services</a>
         <a href="#pricing">Pricing</a>
         <a href="#gallery">Gallery</a>
+        <a href="#how">How it works</a>
+        <a href="#request">Request a Restring</a>
+        <a href="#faq">FAQ</a>
         <a href="#locations">Locations</a>
       </nav>
       <div class="footer-links">
@@ -711,6 +885,7 @@ footer{border-top:1px solid var(--line);background:var(--bg-2);padding:52px 0 40
         <a href="tel:+35799331469">+357 99 331469</a>
         <a href="https://wa.me/35799331469" target="_blank" rel="noopener">Chat on WhatsApp</a>
         <a href="https://maps.app.goo.gl/hJ4HhdAr8emjLKvS7" target="_blank" rel="noopener">Find us on Google Maps</a>
+        <a href="https://www.facebook.com/profile.php?id=61598332197255" target="_blank" rel="noopener">Professional Tennis Stringing Limassol on Facebook</a>
       </div>
     </div>
     <div class="footer-bottom">
@@ -826,6 +1001,32 @@ footer{border-top:1px solid var(--line);background:var(--bg-2);padding:52px 0 40
     else if (e.key === "ArrowLeft") show(current - 1);
     else if (e.key === "ArrowRight") show(current + 1);
   });
+
+
+  /* Request a Restring -> WhatsApp */
+  var form = document.getElementById("restringForm");
+  if (form) {
+    form.addEventListener("submit", function(e){
+      e.preventDefault();
+      function val(id){ var el = document.getElementById(id); return el ? el.value.trim() : ""; }
+      var lines = [
+        "Hello! I would like to request a restring.",
+        "",
+        "Name: " + val("fName"),
+        "Phone: " + val("fPhone")
+      ];
+      if (val("fRacket")) lines.push("Racket: " + val("fRacket"));
+      lines.push("String: " + val("fString"));
+      var mains = val("fMains"), crosses = val("fCrosses");
+      if (mains || crosses) lines.push("Tension: " + (mains || "-") + " / " + (crosses || "-") + " kg (mains/crosses)");
+      if (val("fDay")) lines.push("Drop-off: " + val("fDay"));
+      var urgent = document.getElementById("fUrgent");
+      if (urgent && urgent.checked) lines.push("Urgent same-day service (+\u20ac5): YES");
+      if (val("fNotes")) lines.push("Notes: " + val("fNotes"));
+      var url = "https://wa.me/35799331469?text=" + encodeURIComponent(lines.join("\n"));
+      window.open(url, "_blank", "noopener");
+    });
+  }
 
   /* Touch swipe */
   var touchX = null;
